@@ -250,7 +250,7 @@ a {
 }
 
 .card:nth-child(2) {
-    background-image: linear-gradient(to bottom, #26c7ea, white);
+    background-image: linear-gradient(to bottom, #ea2698, rgb(164, 204, 55));
 
     input {
         margin-bottom: 20px;
@@ -258,6 +258,34 @@ a {
 
     h3 {
         color: black;
+    }
+}
+
+.card:nth-child(3) {
+    background-image: linear-gradient(to bottom, #31a73b, rgb(133, 211, 32));
+
+    input {
+        margin-bottom: 10px;
+    }
+
+    h3 {
+        color: black;
+    }
+
+
+    h4 {
+        text-align: center;
+        margin-bottom: 5px;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-style: 18px;
+        font-style: italic;
+    }
+    p{
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        margin-top: 5px;
+        font-style: 18px;
+        font-style: italic;
+        text-align: center;
     }
 }
 
@@ -269,5 +297,61 @@ a {
     margin-top: 15px;
     color: #121212;
     letter-spacing: 1px;
+
+}
+
+.card:nth-child(4) {
+    background-image: linear-gradient(to bottom, #26793a, rgb(53, 211, 32));
+
+    input {
+        margin-bottom: 10px;
+    }
+
+    h3 {
+        color: black;
+    }
+}
+
+p{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 5px;
+    font-style: 18px;
+    font-style: italic;
+    text-align: center;
+}
+
+.card:nth-child(5) {
+    background-image: linear-gradient(to bottom, #32d6c0, rgb(32, 59, 211));
+
+    button {
+        background-color: #273e7e;
+        margin-bottom: 10px;
+    }
+
+    h3 {
+        color: black;
+    }
+    h2 {
+        text-align: center;
+        margin-bottom: 5px;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-style: 18px;
+        font-style: italic;
+    }
+}
+
+p{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 5px;
+    font-style: 18px;
+    font-style: italic;
+    text-align: center;
+}
+
+
+.card:nth-child(6) {
+    h3 {
+        color: black;
+    } 
 
 }

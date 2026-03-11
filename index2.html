@@ -57,10 +57,35 @@
                         <button id="btn1">Порівняти</button>
                         <p id="result1"></p>
                     </div>
-                    <div class="card"></div>
-                    <div class="card"></div>
-                    <div class="card"></div>
-                    <div class="card"></div>
+                    <div class="card">
+                        <h3>Обчислення дискримінанта (D) і коренів квадратного рівняння</h3>
+                        <h4>ax^2+bx+c=0</h4>
+                        <input type="text" id="a" placeholder="Введіть коефіцієнт a">
+                        <input type="text" id="b" placeholder="Введіть коефіцієнт b">
+                        <input type="text" id="c" placeholder="Введіть коефіцієнт c">
+                        <button onclick="submit()">Обчислити</button>
+                        <p id="result2"></p>
+                    </div>
+                    <div class="card">
+                        <h3>Гра вгадай число</h3>
+                        <input type="text" id="inp" placeholder="Введіть число від 1 до 100">
+                        <button onclick="submit1()">Спробувати</button>
+                        <p id="result3"></p>
+                        
+                    </div>
+                    <div class="card">
+                        <div class="block-3">
+                            <h3>Гра камінь-ножиці-папір</h3>
+                            <button onclick="playGame('камінь')">Камінь</button>
+                            <button onclick="playGame('ножиці')">Ножиці</button>
+                            <button onclick="playGame('папір')">Папір</button>
+                                
+                            <p id="game-result">Оберіть жест!</p>
+                        </div>
+                </div>
+                <div class="card" id="coca">
+                    <h3>Тут просто колір міняється</h3>
+                    <button onclick="cc()">Змінити колір</button>
                 </div>
             </div>
         </section>
